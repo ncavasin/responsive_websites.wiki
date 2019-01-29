@@ -196,20 +196,37 @@ Welcome to the responsive_websites wiki!
   * <strong>Orange</strong> transmits cheerfullness and creativity.
     * Draws attention without being overpowered as red.
     * Can be associated with friendliness, confidence and courage.
+  
   * <strong>Yellow</strong> transmits energy and gives the feeling of happiness and liveliness.
     * Can be associated with curiosity, intelligence and brightness.
+  
   * <strong>Green</strong> transmits harmony, nature, life and health.
     * Can be associated with money.
     * In design causes a balancing effect and harmony effect.
   * <strong>Blue</strong> transmits patience, peace, trustworthiness and stability.
     * One of the most beloved colors, especially bye men.
     * Associated with professionalism, trust and honor.
+  
   * <strong>Purple</strong> transmits power, nobility and wealth.
     * Can give a sense of wisdom, royalty, nobility, luxury and mistery.
   * <strong>Pink</strong> expresses romance, passivity, care, peace and affection.
   * <strong>Brown</strong> transmits relaxation and confidence.
     * Can be associated to earthiness, nature, durability, comfort and reliability.
+  
   * For <strong>more information</strong> about colors take a look at "Color Theory" articles inside the <em>color</em> folder.
+
+* Text over images tips:
+  * Put text directly on the image <strong>if and only if</strong> it's quite dark and the text is white, otherwise <strong>don't do it</strong> because they won't contrast!
+  
+  * <strong>Overlay</strong> the image with <strong>a color</strong>, normally black, and then put the text on top of it.
+  
+  * <strong>Overlay</strong> the image with <strong>color gradients</strong> to achieve better results => use the color tips above to find the best color gradient.
+  
+  * Put the text <strong>in a box</strong>. The box should be opaque and transparent to achieve a better contrast.
+  
+  * <strong>Blur</strong> the image. It's very powerful and good looking. You can blur the whole image or use an out-of-focus area of a photo as the blur => Make sure the text stays at the <strong>same position</strong> on all screen resolutions.
+
+  * <strong>Floor-fade</strong> the image. It's a technique where an image subtly fades towards black at the bottom with white text written over it. It's unnoticeable and improves readibility a lot!
 
 ## Section 5 - The killer website project
 
