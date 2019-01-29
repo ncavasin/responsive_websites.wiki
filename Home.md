@@ -178,15 +178,38 @@ Welcome to the responsive_websites wiki!
 
 * 1 - Typography tips:
   * Use font size between 15px and 25px.
-  * Use really big sizes for headlines, 32px +.
+  * Use <strong>really big</strong> sizes for headlines, 32px +.
     * It may be a good idea to decrease font weight too.
   * Use linespaces (vertical spaces between lines) between 120-150%.
   * Each line should have 45 to 90 characters.
   * Make sure to choose the most adequate fonts based on the type of website.
     * Sans-serif family is one of the most used.
   
-* 2 - 
+* 2 - Color tips:
+  * Use a <strong>single</strong> base color for the web design.
+  * <strong>Never</strong> use black for any part of the design.
 
+* 3 - Color feelings:
+  * <strong>Red</strong> transmits power, passion, strength and excitement.
+    * Brighter tones are energetic.
+    * Darker shades are more powerful and elegant.
+  * <strong>Orange</strong> transmits cheerfullness and creativity.
+    * Draws attention without being overpowered as red.
+    * Can be associated with friendliness, confidence and courage.
+  * <strong>Yellow</strong> transmits energy and gives the feeling of happiness and liveliness.
+    * Can be associated with curiosity, intelligence and brightness.
+  * <strong>Green</strong> transmits harmony, nature, life and health.
+    * Can be associated with money.
+    * In design causes a balancing effect and harmony effect.
+  * <strong>Blue</strong> transmits patience, peace, trustworthiness and stability.
+    * One of the most beloved colors, especially bye men.
+    * Associated with professionalism, trust and honor.
+  * <strong>Purple</strong> transmits power, nobility and wealth.
+    * Can give a sense of wisdom, royalty, nobility, luxury and mistery.
+  * <strong>Pink</strong> expresses romance, passivity, care, peace and affection.
+  * <strong>Brown</strong> transmits relaxation and confidence.
+    * Can be associated to earthiness, nature, durability, comfort and reliability.
+  * For <strong>more information</strong> about colors take a look at "Color Theory" articles inside the <em>color</em> folder.
 
 ## Section 5 - The killer website project
 
