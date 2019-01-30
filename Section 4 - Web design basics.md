@@ -110,4 +110,6 @@
 * Interesting websites:
   * <a href=https://calltoidea.com/>Design elements</a>.
   * <a href=http://femmebot.github.io/google-type/>Google fonts inspiration</a>.
+  * <a href=https://github.com/dypsilon/frontend-dev-bookmarks>Fron-end developer resources</a>.
+  * <a href=https://www.designroundup.xyz/oozled>Curated resources for everything creative</a>.
   
