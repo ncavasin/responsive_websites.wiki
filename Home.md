@@ -184,6 +184,7 @@ Welcome to the responsive_websites wiki!
   * Each line should have 45 to 90 characters.
   * Make sure to choose the most adequate fonts based on the type of website.
     * Sans-serif family is one of the most used.
+  * Take a loot at the course e-book to find free fonts!
   
 * 2 - Color tips:
   * Use a <strong>single</strong> base color for the web design.
@@ -212,8 +213,9 @@ Welcome to the responsive_websites wiki!
   * <strong>Pink</strong> expresses romance, passivity, care, peace and affection.
   * <strong>Brown</strong> transmits relaxation and confidence.
     * Can be associated to earthiness, nature, durability, comfort and reliability.
-  
   * For <strong>more information</strong> about colors take a look at "Color Theory" articles inside the <em>color</em> folder.
+  
+  * Take a look at the course e-book to find free images!
 
 * Text over images tips:
   * Put text directly on the image <strong>if and only if</strong> it's quite dark and the text is white, otherwise <strong>don't do it</strong> because they won't contrast!
@@ -227,6 +229,19 @@ Welcome to the responsive_websites wiki!
   * <strong>Blur</strong> the image. It's very powerful and good looking. You can blur the whole image or use an out-of-focus area of a photo as the blur => Make sure the text stays at the <strong>same position</strong> on all screen resolutions.
 
   * <strong>Floor-fade</strong> the image. It's a technique where an image subtly fades towards black at the bottom with white text written over it. It's unnoticeable and improves readibility a lot!
+  
+* Icons tips:
+  * Use icons to list <strong>features/steps</strong>.
+  
+  * Use icons for <strong>actions and links</strong>.
+    * They must be recognizable.
+    * They must be labeled.
+  
+  * Icons <strong>shouldn't</strong> take a center stage in the website design => They play a supporting role!
+  
+  * Use vectorized icons whenever posible (they are scalable). <strong>Avoid</strong> icon images.
+  
+  * Take a look at the course e-book to get free icons!
 
 ## Section 5 - The killer website project
 
