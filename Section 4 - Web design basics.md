@@ -85,3 +85,29 @@
   * User inteface is the <strong>presentation</strong> of a product, how it looks and feels.
   * User experience is the overall <strong>experience</strong> the user has with a product => User interface + how the product works.
   * Take a look at the e-book for a <strong>free</strong> UX crash course!
+
+* Getting inspired:
+  * <strong>Collect</strong> designs that you like.
+    * Try to understand everything about them.
+  * Why do they look good?
+  * What do they have in common?
+  * How were they built in HTML and CSS?
+  * Use Chrome-Developer-Tools to get the answers.
+  * <strong>Steal</strong> like an artist.
+
+* Check beautiful these beautiful websites:
+    * <a href=https://www.siteinspire.com/>Site inspire</a>.
+    * <a href=https://dribbble.com/>Dribble</a>.
+    * <a href=https://www.behance.net/>Behance</a>.
+    * <a href=https://onepagelove.com/>One page one love</a>.
+    * <a href=https://www.admiretheweb.com/>Admire the web</a>.
+    * Dribble designers:
+      * <a href=https://dribbble.com/victorerixon>Victor Erixon</a>.
+      * <a href=https://dribbble.com/benske>Benoit Boucart</a>.
+      * <a href=https://dribbble.com/peterfinlan>Peter Finlan</a>.
+      * <a href=https://dribbble.com/Radium>Cosmin Capitanu</a>.
+
+* Interesting websites:
+  * <a href=https://calltoidea.com/>Design elements</a>.
+  * <a href=http://femmebot.github.io/google-type/>Google fonts inspiration</a>.
+  
