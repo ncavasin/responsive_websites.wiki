@@ -1,6 +1,3 @@
-
-## Section 4 - Web design basics
-
 * 1 - Typography tips:
   * Use font size between 15px and 25px.
   * Use <strong>really big</strong> sizes for headlines, 32px +.

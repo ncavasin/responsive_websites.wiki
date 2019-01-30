@@ -1,6 +1,3 @@
-
-## Section 3 - Formatting with CSS
-
 * 1 - Use "link" tag to link CSSs files to the HTML. It must be placed in the HTML "header".<br>
   * e.g: \<link rel="stylesheet" type="text/css" href="style.css">
 
