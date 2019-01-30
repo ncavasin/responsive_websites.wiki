@@ -30,6 +30,8 @@ Welcome to the responsive_websites wiki!
     \<p><em>...p text goes here...</em>\</p><br>
     \</div>
 
+* Check the <a href=https://www.w3schools.com/html/default.asp>w3 HTML course</a>.
+
 ## Section 3 - Formatting with CSS
 
 * 1 - Use "link" tag to link CSSs files to the HTML. It must be placed in the HTML "header".<br>
@@ -173,6 +175,12 @@ Welcome to the responsive_websites wiki!
         top: 10px;<br>
         right: 30px;<br>
     }
+
+* Check the CSS reference website <a href=https://tympanus.net/codrops/css_reference/>here</a>.
+
+* Check the CSS most used selectors <a href=https://code.tutsplus.com/tutorials/the-30-css-selectors-you-must-memorize--net-16048>here</a>.
+
+* Take a look at some Chrome-Developer-Tools tips <a href=https://www.labnol.org/software/chrome-dev-tools-tutorial/28131/>here</a>.
 
 ## Section 4 - Web design basics
 
