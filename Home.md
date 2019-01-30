@@ -252,12 +252,17 @@ Welcome to the responsive_websites wiki!
     * Website's sections.
     * <strong>Don't</strong> exaggerate!
 
-* Whitespaces define <strong>visual hierarchy</strong>. They describe <strong>invisible relationships</strong> between elements of the website.
+  * Whitespaces define <strong>visual hierarchy</strong>. They describe <strong>invisible relationships</strong> between elements of the website.
 
-* Design using this guidelines:
-  * Define where the audience should <strong>look first</strong>.
-  * <strong>Establish a flow</strong> that corresponds to the content's message, aka establish visual hierarchy.
-  * Use <strong>whitespaces</strong> to build that flow.
+  * Design using this guidelines:
+    * Define where the audience should <strong>look first</strong>.
+    * <strong>Establish a flow</strong> that corresponds to the content's message, aka establish visual hierarchy.
+    * Use <strong>whitespaces</strong> to build that flow.
+
+* User experience:
+  * User inteface is the <strong>presentation</strong> of a product, how it looks and feels.
+  * User experience is the overall <strong>experience</strong> the user has with a product => User interface + how the product works.
+  * Take a look at the e-book for a <strong>free</strong> UX crash course!
 
 ## Section 5 - The killer website project
 
