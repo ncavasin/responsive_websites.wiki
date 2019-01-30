@@ -243,6 +243,22 @@ Welcome to the responsive_websites wiki!
   
   * Take a look at the course e-book to get free icons!
 
+* Spacing and layout:
+  * White spaces are the key to create a <strong>clean and simple</strong> look-and-feel.
+  
+  * Put whitespaces between:
+    * Elements.
+    * Groups of elements.
+    * Website's sections.
+    * <strong>Don't</strong> exaggerate!
+
+* Whitespaces define <strong>visual hierarchy</strong>. They describe <strong>invisible relationships</strong> between elements of the website.
+
+* Design using this guidelines:
+  * Define where the audience should <strong>look first</strong>.
+  * <strong>Establish a flow</strong> that corresponds to the content's message, aka establish visual hierarchy.
+  * Use <strong>whitespaces</strong> to build that flow.
+
 ## Section 5 - The killer website project
 
 
