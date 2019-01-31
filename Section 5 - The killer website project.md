@@ -36,6 +36,14 @@
    * Monitor the users behaviour and **change** the website if *needed*.
    * Update the content regularly: blog.
 
+# Ingredients for responsive webdesign
+
+1. Fluid grid: all layout elements are sized in **relative units** (percentajes) *instead* of absolute units (pixels).
+
+2. Flexible images: also sized in **relative units**.
+
+3. Media queries: allows us to specify **different** CSS style **rules** for **different** browser **widths**.
+
 # Interesting websites
 
 * Check the "Periodic table of Web Design Process" <a href=https://www.newdesigngroup.ca/website-design/web-design-process-infographic/>here</a>.
