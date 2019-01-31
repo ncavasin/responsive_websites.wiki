@@ -1,5 +1,5 @@
 # Content
-1. Use ``"link"`` tag to **link CSSs files** to the HTML. It must be placed in the HTML "header".
+1. Use ``"link"`` tag to **link CSSs files** to the HTML. It must be placed in the HTML ``"header"``.
     ~~~
     e.g: 
         
