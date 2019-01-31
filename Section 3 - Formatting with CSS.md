@@ -129,7 +129,7 @@
     
             e.g: 
 
-            .blog-post{
+                .blog-post{
                     background-color: #0000FF;
                     width: 75%;
                     float: left;
