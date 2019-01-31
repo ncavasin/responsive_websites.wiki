@@ -6,7 +6,7 @@
         <link rel="stylesheet" type="text/css" href="style.css">
     ~~~
 
-2. CSS is **rule based**. Each rule has a **selector** ``(h1, h2, p,`` etc.) and a **decoration block** ``(color, font-size, font-family,``etc.).
+2. CSS is **rule based**. Each rule has a **selector** (``h1, h2, p,`` etc.) and a **decoration block** (``color, font-size, font-family,``etc.).
     ~~~
     e.g: 
 
@@ -112,89 +112,89 @@
 
 11.  To define the properties of an element (padding, border or margin), do it inside its own rule.
      
-    e.g:
+            e.g:
 
-        h1{
-            font-size: 40px;
-            margin-bottom: 20px;
-        }
-        
-        h2{ 
-            font-size: 30px;
-            margin-bottom: 10px;
-        }
+                h1{
+                    font-size: 40px;
+                    margin-bottom: 20px;
+                }
+                
+                h2{ 
+                    font-size: 30px;
+                    margin-bottom: 10px;
+                }
     
 
-12.  The ``"float"`` CSS property allows to put block elements side-by-side. It's a very interesting property because an element can be **pushed** left or right, allowing other elements to **wrap around** it.<br><br>To move other elements **to the right of the selected one**, set ``"float"`` to ``left`` => the element will be floated to the left, causing all other elements to move to its right.<br><br>To move other elements **to the left of the selected one**, set ``"float"`` to ``right`` => the element will be floated to the right, causing all other elements to move to its left.
-
-    e.g: 
-
-        .blog-post{
-            background-color: #0000FF;
-            width: 75%;
-            float: left;
-        }
-        
-        .other-posts{ 
-        background-color: #00FF00;
-        width: 25%;
-        float: left;
-        }
+12.  The ``"float"`` CSS property allows to put block elements side-by-side. It's a very interesting property because an element can be **pushed** left or right, allowing other elements to **wrap around** it.<br><br>To move other elements **to the right of the selected one**, set ``"float"`` to ``left`` => the element will be floated to the left, causing all other elements to move to its right.<br><br>To move other elements **to the left of the selected one**, set ``"float"`` to ``right`` => the element will be floated to the right, causing all other elements to move to its left.<br>
     
+            e.g: 
+
+            .blog-post{
+                    background-color: #0000FF;
+                    width: 75%;
+                    float: left;
+                }
+                
+                .other-posts{ 
+                background-color: #00FF00;
+                width: 25%;
+                float: left;
+                }
+       
 
 13.  The **cleanest** way of **defining the margins** of a box is using the "margin" property which is allows to set all of them in the same line. The order is clock-wise (top, right, bottom, left).
-    ~~~
-    e.g:
+        
+            e.g:
 
-        .container{
-            margin: 20px auto 0 auto;
-        }
-    ~~~
+                .container{
+                    margin: 20px auto 0 auto;
+                }
+        
 
 14.  To **define the borders** of a box use the "border" property (border-top/right/bottom/left). Its input values are: width, type and color.
-    ~~~
-    e.g:
-        
-        .author-box{
-            border-top: 1px solid #808080;
-        }
-    ~~~
+
+            e.g:
+                
+                .author-box{
+                    border-top: 1px solid #808080;
+                }
+
 
 15.  Use the 'img' CSS selector to format all the images inside of a box that has assigned a **previously defined class**.
-    ~~~
-    e.g:
+    
+            e.g:
 
-        .author-box{  
-            border-top: 1px solid #808080;
-            padding-top: 20px;
-        }
+                .author-box{  
+                    border-top: 1px solid #808080;
+                    padding-top: 20px;
+                }
 
-        .author-box img{
-            height: 100px;
-            widht: 100px;
-            border-radius: 50%;
-            float: left;
-            margin-bottom: 20px;
-        }
-    ~~~
+                .author-box img{
+                    height: 100px;
+                    widht: 100px;
+                    border-radius: 50%;
+                    float: left;
+                    margin-bottom: 20px;
+                }
+
 
 16.  Elements with **absolute positioning** can be positioned *everywhere* we want inside their parent elements **if and only if** the parent positioning *is relative*.<br>
-    ~~~
-    e.g: (blog-post is date's parent class)
+    
+            e.g: (blog-post is date's parent class)
 
-        .blog-post{
-            width: 75%;
-            float: left;
-            padding-right: 30px;
-            position: relative; 
-        }
+                .blog-post{
+                    width: 75%;
+                    float: left;
+                    padding-right: 30px;
+                    position: relative; 
+                }
 
-        .date{
-            position: absolute;
-            top: 10px;
-            right: 30px;
-        }
-    ~~~
+                .date{
+                    position: absolute;
+                    top: 10px;
+                    right: 30px;
+                }
+            
     
 # Interesting websites
 
