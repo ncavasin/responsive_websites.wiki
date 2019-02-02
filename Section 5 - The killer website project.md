@@ -44,7 +44,7 @@
 
 3. Media queries: allows us to specify **different** CSS style **rules** for **different** browser **widths**.
 
-# Lecture #39 content
+# Lectures #39-40 content
 
 1. HTML elements: ``header``, ``nav``, ``ul``, ``li``.
 
@@ -97,16 +97,16 @@
   4. Use ``height`` *property* to define the image height.
      * Use ``100vh`` *attribute* to define the image as high as the **browser viewport**.
 
-    ~~~        
-    e.g:
+        ~~~        
+        e.g:
 
-        header{
-            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(img/hero.jpg);
-            background-size: cover;
-            background-position: center;
-            height: 100vh; 
-        }
-    ~~~     
+            header{
+                background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(img/hero.jpg);
+                background-size: cover;
+                background-position: center;
+                height: 100vh; 
+            }
+        ~~~     
 
   5. To **center a box**, define a HTML ``<div>`` and give it a class name. Then define a CSS rule for that class with the following features:
      * **Absolute positioning**.
@@ -115,20 +115,20 @@
      * Use the ``transform`` *property* with the ``translate()`` *attribute* to **place** the **box** in the desired position.
        * ``translate(-50%, -50%)`` **moves** the box **half** of its height **up** and **half** of its width to the **left**.
    
-    ~~~
-    e.g:
+        ~~~
+        e.g:
 
-        .hero-text-box{
-            position: absolute;
-            width: 1140px;
-            top: 50%;
-            left: 50%;
-            transform: translate(-50%, -50%);
-        }
-    ~~~
-    
+            .hero-text-box{
+                position: absolute;
+                width: 1140px;
+                top: 50%;
+                left: 50%;
+                transform: translate(-50%, -50%);
+            }
+        ~~~
 
-# Lecture #40 content
+
+# Lecture #41 content
 
 # Interesting websites
 
