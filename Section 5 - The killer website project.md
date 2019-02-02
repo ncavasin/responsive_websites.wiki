@@ -44,7 +44,7 @@
 
 3. Media queries: allows us to specify **different** CSS style **rules** for **different** browser **widths**.
 
-# Lectures #39-40 content
+# Lectures #39-41 content
 
 1. HTML elements: ``header``, ``nav``, ``ul``, ``li``.
 
@@ -54,7 +54,7 @@
 
 4. How to make a vertically and horizontally **centered box**.
 
-5. How to **design bottons**.
+5. How to **design buttons**.
 
 6. The 4 link states in CSS: ``link``, ``visited``, ``hover``, ``active``.
 
@@ -64,9 +64,13 @@
 
 ***
 
+## #39
+
 * HTML:
   1. ``<header>`` works like ``<div>`` but tells the search engines where is the header of the HTML file. It **adds semantic meaning**.
   2. When defining a link with ``href`` use ``#`` (hashtag) as value to create a dummy link replacing a **future working link**.
+
+  3. The ``<div>`` element has been assigned to the ``hero-text-box`` beacuse it will be **centered** using CSS.
     ~~~
     e.g:
 
@@ -108,7 +112,7 @@
         }
     ~~~     
 
-  5. To **center a box**, define a HTML ``<div>`` and give it a class name. Then define a CSS rule for that class with the following features:
+  5. To **center a box**, define a HTML ``<div>`` and assign it a class name. Then define a CSS rule for that class with the following features:
      * **Absolute positioning**.
      * **Same** width as the rows' width (normally 1140px).
      * **Top** and **left** margins at **50%** far from the containig box (``<div>``) margins.
@@ -127,8 +131,119 @@
         }
     ~~~
 
+***
+## #40 
 
-# Lecture #41 content
+* HTML:
+  1. Assign a **"super class"** (``btn``) to the dummy buttons to **share** the common CSS styling. Then assign them a **"sub class"** (``btn-full`` and ``btn-ghost``) to have their exclusive CSS styling.
+
+    ~~~
+    e.g:
+    
+                <div class="hero-text-box">
+                    <h1>Goodbye junk food.<br>Hello super healthy meals.</h1>
+                    <a class="btn btn-full" href="#">I’m hungry</a>
+                    <a class="btn btn-ghost" href="#">Show me more</a>
+                </div>
+    ~~~
+
+  3. 
+
+* CSS:
+
+  1. Use ``text-transform`` *property* to modify the **text capitalization**.
+     * Possible *attributes* are: ``uppercase``,  ``lowercase`` and ``capitalize``.
+
+  2. Use ``letter-spacing`` to define  the **space** between every **letter**.
+     * Use **px** as unit value. 1px should be fine.
+
+  3. Use ``word-spacing`` to define the **space** between the every **word**.
+     * Use **px** as unit value. 4px should be fine.
+
+    ~~~
+    e.g:
+
+        h1{
+            margin-top: 0;
+            margin-bottom: 20px;
+            color: #ffffff;
+            font-size: 240%;
+            font-weight: 300;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            word-spacing: 4px;
+        }
+    ~~~
+
+  4. In the **CSS box-model** there is a *third* element, called **inline-block** is like an inline-element but it can have **padding and margin** but it **doesn't forces** linebreaks.
+
+  5. Use ``display`` *property* combined with the ``inline-block`` *attribute* to define an element as an **inline-block**.
+     * Then define the ``margin`` and/or ``padding`` *attributes* as if it were an inline-element.
+
+  6. Use ``text-decoration`` *property* to define the decoration applied to text.
+     * Use ``none`` *attribute* to **remove** the text-underline from the buttons.
+
+  7. Use ``border-radious`` *property* to make the buttons round-shaped.
+     * Define an exaggerated value like ``200px``. 
+
+    ~~~
+    e.g:
+
+        .btn{
+            display: inline-block;
+            padding: 10px 30px;
+            text-decoration: none;
+            border-radious: 200px;
+        }
+    ~~~ 
+
+  8. Links in general (ergo *buttons*) can have **4 different states**:
+     * Link (normal state).
+     * Visited (after clicked).
+     * Hover (mouse over it).
+     * Active (being clicked).
+  
+  9. To define how every link state should look CSS has **pseudo-classes**. They are defined with a **``:``** (colon) **after** the class name.
+
+     ~~~
+     e.g:
+
+        .btn:link,
+        .btn:visited{
+            display: inline-block;
+            padding: 10px 30px;
+            text-decoration: none;
+            border-radious: 200px;
+        }
+
+        .btn:hover,
+        .btn:active{
+            background-color: #cf6d17;    
+        }
+     ~~~  
+  
+  10. Use CSS**3** ``transition`` *property* to create **smooth transitions** from one *link state* to another.
+      * The *attribute/s* are the **name** of the **property** that we want to be affected and the **time**  that the transition should **last**. 
+  
+    ~~~
+    e.g:
+        .btn:link,
+        .btn:visited{
+            display: inline-block;
+            padding: 10px 30px;
+            text-decoration: none;
+            border-radious: 200px;
+            transition: background-color 0.5s, border 0.5s, color 0.5s;
+        }
+    ~~~
+
+# Lectures #42-00 content
+
+
+
+
+
+
 
 # Interesting websites
 
