@@ -84,15 +84,15 @@
 
 * CSS:
   1. Use ``background-image`` *property* to define a background image.
-     * Use ``url()`` *attribute* to define the path to the background image.
+     * Use ``linear-gradient()`` *attribute* to define a gradient (with *transparency*) giving the background image a darker tone.
 
-     * Use ``linear-gradient()`` *attribute* to define a gradient an give the background image a darker tone.
+     * Use ``url()`` *attribute* to define the **path** to the background image.
 
   2. Use ``background-size`` *property* to define **how** the background-image **covers** the background **positioning area**.
      * Use ``cover`` *attribute* to make the background image **completely cover** the  background positioning area.
 
   3. Use ``background-position`` *property* to define **where** the background-image is positioned.
-    * Use ``center`` *attribute* to **center** the image to the background positioning area.
+     * Use ``center`` *attribute* to **center** the image to the background positioning area.
     
   4. Use ``height`` *property* to define the image height.
      * Use ``100vh`` *attribute* to define the image as high as the **browser viewport**.
@@ -109,9 +109,9 @@
     ~~~     
 
   5. To **center a box**, define a HTML ``<div>`` and give it a class name. Then define a CSS rule for that class with the following features:
-     * Assign it **absolute positioning**.
-     * Make it the **same** width as the rows' width (normally 1140px).
-     * Define it's **top** and **left** margins at **50%** far from the containig box (``<div>``) margins.
+     * **Absolute positioning**.
+     * **Same** width as the rows' width (normally 1140px).
+     * **Top** and **left** margins at **50%** far from the containig box (``<div>``) margins.
      * Use the ``transform`` *property* with the ``translate()`` *attribute* to **place** the **box** in the desired position.
        * ``translate(-50%, -50%)`` **moves** the box **half** of its height **up** and **half** of its width to the **left**.
    
@@ -126,6 +126,7 @@
             transform: translate(-50%, -50%);
         }
     ~~~
+    
 
 # Lecture #40 content
 
