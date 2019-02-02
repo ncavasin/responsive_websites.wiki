@@ -147,8 +147,6 @@
                 </div>
     ~~~
 
-  3. 
-
 * CSS:
 
   1. Use ``text-transform`` *property* to modify the **text capitalization**.
