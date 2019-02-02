@@ -44,6 +44,91 @@
 
 3. Media queries: allows us to specify **different** CSS style **rules** for **different** browser **widths**.
 
+# Lecture #39 content
+
+1. HTML elements: ``header``, ``nav``, ``ul``, ``li``.
+
+2. Text over image: make image **darker**.
+
+3. How to make images as high as the **browser viewport**.
+
+4. How to make a vertically and horizontally **centered box**.
+
+5. How to **design bottons**.
+
+6. The 4 link states in CSS: ``link``, ``visited``, ``hover``, ``active``.
+
+7. CSS3 transitions for **small animations**.
+
+8. How to create **simple navigation**.
+
+***
+
+* HTML:
+  1. ``<header>`` works like ``<div>`` but tells the search engines where is the header of the HTML file. It **adds semantic meaning**.
+  2. When defining a link with ``href`` use ``#`` (hashtag) as value to create a dummy link replacing a **future working link**.
+    ~~~
+    e.g:
+
+        <body>
+                <header>
+                    <div class="hero-text-box">
+                        <h1>Goodbye junk food. Hello super healthy meals.</h1>
+                        <a href="#">I’m hungry</a>
+                        <a href="#">Show me more</a>
+                    </div>
+                </header>
+        </body>
+    ~~~
+
+
+* CSS:
+  1. Use ``background-image`` *property* to define a background image.
+     * Use ``url()`` *attribute* to define the path to the background image.
+
+     * Use ``linear-gradient()`` *attribute* to define a gradient an give the background image a darker tone.
+
+  2. Use ``background-size`` *property* to define **how** the background-image **covers** the background **positioning area**.
+     * Use ``cover`` *attribute* to make the background image **completely cover** the  background positioning area.
+
+  3. Use ``background-position`` *property* to define **where** the background-image is positioned.
+    * Use ``center`` *attribute* to **center** the image to the background positioning area.
+    
+  4. Use ``height`` *property* to define the image height.
+     * Use ``100vh`` *attribute* to define the image as high as the **browser viewport**.
+
+    ~~~        
+    e.g:
+
+        header{
+            background-image: linear-gradient(rgba(0, 0, 0, 0.7), rgba(0, 0, 0, 0.7)), url(img/hero.jpg);
+            background-size: cover;
+            background-position: center;
+            height: 100vh; 
+        }
+    ~~~     
+
+  5. To **center a box**, define a HTML ``<div>`` and give it a class name. Then define a CSS rule for that class with the following features:
+     * Assign it **absolute positioning**.
+     * Make it the **same** width as the rows' width (normally 1140px).
+     * Define it's **top** and **left** margins at **50%** far from the containig box (``<div>``) margins.
+     * Use the ``transform`` *property* with the ``translate()`` *attribute* to **place** the **box** in the desired position.
+       * ``translate(-50%, -50%)`` **moves** the box **half** of its height **up** and **half** of its width to the **left**.
+   
+    ~~~
+    e.g:
+
+        .hero-text-box{
+            position: absolute;
+            width: 1140px;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+    ~~~
+
+# Lecture #40 content
+
 # Interesting websites
 
 * Check the "Periodic table of Web Design Process" <a href=https://www.newdesigngroup.ca/website-design/web-design-process-infographic/>here</a>.
