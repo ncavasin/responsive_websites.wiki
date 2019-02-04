@@ -235,8 +235,66 @@
         }
     ~~~
 
+## #41
+
+* HTML:
+  
+  1. Use ``<nav>`` to define a **navigation bar**. Usually placed in the Header section.
+  
+  2. Use ``<ul>`` to define an **unordered list**.
+  
+  3. Use ``<li> `` to define an **element** *inside* an unordered list.
+
+    ~~~
+    e.g:
+
+        <nav>
+            <div class="row">
+                <img src="/omnifood/resources/img/logo-white.png" alt="Omnifood logo" class="logo">
+                
+                <ul class="main-nav">
+                    <li> <a href="#">Food delivery</a> </li>
+                    <li> <a href="#">How it works</a> </li>
+                    <li> <a href="#">Our cities</a> </li>
+                    <li> <a href="#">Sign up</a> </li>
+                </ul>
+            </div>
+        </nav>
+    ~~~
+      
+  4. a
+
+* CSS:
+  
+  1. Use ``list-style`` *property* to tweak unordered lists (``<ul>``).
+     * Set it to ``none`` to remove the bullet points. 
+
+    ~~~
+    e.g:
+
+        .main-nav{
+            float: right;
+            list-style: none;
+            margin-top: 55px;
+        }
+    ~~~
+
+  2. Remember: to **select an element** *inside* a box use a **space** between the box's class and the element to decorate.   
+    ~~~
+    e.g: (selecting and decorating al <li> elements inside the "main-nav" class)
+            
+        .main-nav li{
+            display: inline-block;
+            margin-left: 40px;
+        }
+    ~~~ 
+
+  3. **Divide** the original font-size by the pixel size we want. The result is the **percentage value** we need to define in ``font-size``.
+
+
 # Lectures #42-00 content
 
+## #42
 
 
 
