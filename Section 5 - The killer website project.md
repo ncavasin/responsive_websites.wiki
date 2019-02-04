@@ -262,8 +262,6 @@
         </nav>
     ~~~
       
-  4. a
-
 * CSS:
   
   1. Use ``list-style`` *property* to tweak unordered lists (``<ul>``).
