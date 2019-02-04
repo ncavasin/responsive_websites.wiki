@@ -339,6 +339,53 @@ e.g:
 
 ## #43
 
+* HTML:
+   1. To **extend** a *previously defined* class, **add** a sub-class using a ``" "`` (white space) followed by the sub-class' name.
+      * This will allow **extending and redefining** the CSS *decoration*.
+~~~
+e.g: extending "icon ion-ios-infinite" class hierarchy with the "icon-big" sub-class
+
+    <div class="col span-1-of-4 box">
+        <i class="icon ion-ios-infinite icon-big"></i>
+        <h3>Up to 365 days/year</h3>
+        <p>
+            Never cook again! We really mean that. 
+            Our subscription plans include up to 365 days/year coverage. 
+            You can also choose to order more flexibly if that's your style.
+        </p>
+    </div>
+~~~
+
+* CSS:
+  1. Use ``:after`` *pseudo-class* to **add content** to the website just with CSS.
+     * Combine it with the ``display`` *property* and set it to ``block``.
+     * **All** *pseudo-classes* must have a ``content`` *property* **specified**. 
+       1. Set it to ``" "`` (empty space) when no words should appear.
+    ~~~
+    e.g: 
+        h2:after{
+        display: block;
+        height: 2px;
+        background-color: #e67e22;
+        content: " ";
+    }
+    ~~~ 
+  2. Whenever we have **font-icons**, treat them **as fonts** *applying* font *properties*.
+
+  3. **Remember** that ``display: block`` **forces** line breaks!
+
+  4. Extending the ``"icon ion-ios-infinite"`` class hierarchy with the ``"icon-big"`` sub-class to redefine icon's properties.
+    
+    ~~~
+    e.g:
+        .icon-big{
+            font-size: 350%;
+            display: block;
+            color: #e67e22;
+            margin-bottom: 10px;
+        }
+    ~~~   
+   
 # Interesting websites
 
 * Check the "Periodic table of Web Design Process" <a href=https://www.newdesigngroup.ca/website-design/web-design-process-infographic>here</a>.
