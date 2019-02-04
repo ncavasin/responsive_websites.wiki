@@ -290,25 +290,67 @@
   3. **Divide** the original font-size by the pixel size we want. The result is the **percentage value** we need to define in ``font-size``.
 
 
-# Lectures #42-00 content
+# Lectures #42-44 content
+
+1. How to put content on a website directly from CSS with the ``:after`` **pseudo-class**.
+
+2. Use the fluid-grid for the first time.
+
+3. Learn how to use icons.
+
+***
 
 ## #42
 
+* HTML:
+  1. Use ``<section>`` tag to define **sections** in the website.
 
+  2. Each webpage *should* only have **one** ``<h1>`` element.
 
+  3. Use ``&mdash;`` HTML entity to define a *larger* dash.
 
+~~~
+e.g:
 
+    <section class="section-features">
+            <div class="row">
+                <h2>Get food fast &mdash; not fast food.</h2>
+
+                <p class="long-copy">
+                        Hello, we’re Omnifood, your new premium food delivery service.
+                        We know you’re always busy. No time for cooking.
+                        So let us take care of that, we’re really good at it, we promise!
+                </p>
+            </div>
+            
+            <div class="row">
+                <div class="col span-1-of-4">
+                    <i class="icon ion-ios-infinite"></i>
+                    <h3>Up to 365 days/year</h3>
+                    <p>
+                        Never cook again! We really mean that. 
+                        Our subscription plans include up to 365 days/year coverage. 
+                        You can also choose to order more flexibly if that's your style.
+                    </p>
+                </div>
+            </div>
+        </section>
+~~~
+
+## #43
 
 # Interesting websites
 
-* Check the "Periodic table of Web Design Process" <a href=https://www.newdesigngroup.ca/website-design/web-design-process-infographic/>here</a>.
+* Check the "Periodic table of Web Design Process" <a href=https://www.newdesigngroup.ca/website-design/web-design-process-infographic>here</a>.
 
-* Responsive grid system <a href=http://www.responsivegridsystem.com/>here</a>.
+* Responsive grid system <a href=http://www.responsivegridsystem.com>here</a>.
 
-* Get random user profiles <a href=http://randomus/>here</a>.
+* Get random user profiles <a href=http://randomus>here</a>.
 
-* Subtle hover effects <a href=https://tympanus.net/codrops/2014/06/19/ideas-for-subtle-hover-effects/>here</a>.
+* Subtle hover effects <a href=https://tympanus.net/codrops/2014/06/19/ideas-for-subtle-hover-effects>here</a>.
 
-* Social network colors <a href=https://www.designpieces.com/2012/12/social-media-colours-hex-and-rgb/>here</a>.
+* Social network colors <a href=https://www.designpieces.com/2012/12/social-media-colours-hex-and-rgb>here</a>.
 
-* Up-to-date browser support tables for CSS and HTML <a href=https://caniuse.com/>here</a>.
+* Up-to-date browser support tables for CSS and HTML <a href=https://caniuse.com>here</a>.
+  
+* Nice icons <a href="https://github.com/ionic-team/ionicons.git">here<a>.
