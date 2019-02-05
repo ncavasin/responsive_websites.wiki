@@ -677,9 +677,24 @@
         }
     ~~~
 
+
+# Lectures #52-53 content
+
+1. Design with border radius.
+
+2. How to create box shadows with CSS.
+
+***  
+
 ## #52
 
+* Nothing new. Only previous content has been used here.
 
+
+## #53
+
+* CSS:
+  1. 
 
 
 # Interesting websites
