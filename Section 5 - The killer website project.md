@@ -424,7 +424,40 @@
 ## #45
 
 * CSS:
-  1.   a
+  1. Use ``transform`` *property* combined with the ``scale()`` attribute in order to *zoom in* images.
+     * When using ``scale()`` with values > 1, the images will **overflow** its container.
+  
+  2. **In the image's container** use ``overflow`` *property* and set it to ``hidden`` to **only show** the part of the image that is inside of the container.
+
+  3. Use ``opacity`` *property* and set it to ``0.7`` to give the image a grade of **transparency**.
+     * If we want the image to be **darker**, set the ``background-color`` of the containter to ``#000`` (black).
+
+    ~~~
+    e.g:
+
+        .meal-photo{
+            width: 100%;
+            margin: 0;
+            overflow: hidden;
+            background-color: #000000;
+        }
+
+        .meal-photo img{
+            opacity: 0.7;
+            width: 100%;
+            height: auto;
+            transform: scale(1.15);
+            transition: transform 0.5s, opacity 0.5s;
+        }
+
+        .meal-photo img:hover{
+            opacity: 1;
+            transform: scale(1.05);        
+        }
+    ~~~
+
+
+
 
 # Interesting websites
 
