@@ -626,6 +626,61 @@
 
 ## #51
 
+* CSS:
+  1. Use ``background-attachment`` *property* and set it to ``fixed`` to make the background-image **stay fixed** when *scrolling*. It'a very elegant effect.
+
+    ~~~
+    e.g:
+
+        .section-testimonials{
+            background-image: linear-gradient(rgba(0, 0, 0, 0.8), rgba(0, 0, 0, 0.8)), url(/omnifood/resources/css/img/back-customers.jpg);
+            background-size: cover;
+            color: #FFF;
+            background-attachment: fixed;
+        }
+    ~~~
+
+  2. **Always** show testimonies or quotes in *italic* using ``font-style`` *property* set to ``italic``.
+
+    ~~~
+    e.g:
+
+        blockquote{
+            padding: 2%;
+            font-style: italic;
+        }
+    ~~~
+
+  3. Use ``:before`` **pseudo-class** to **insert** content **before** the content of the *affected* class.
+
+  4. Use the ``content`` *property* to define the content to be **inserted** with the ``:before`` **pseudo-class**.
+     * Use the **CSS Glyphs** to **insert** *special characters*.
+
+    ~~~
+    e.g:
+
+        blockquote{
+            padding: 2%;
+            font-style: italic;
+            line-height: 145%;
+            position: relative;
+            margin-top: 40px;
+        }
+
+        blockquote:before{
+            content: "\201C";
+            font-size: 500%;
+            display: block;
+            position: absolute;
+            top: 0;
+            left: -5px;
+        }
+    ~~~
+
+## #52
+
+
+
 
 # Interesting websites
 
