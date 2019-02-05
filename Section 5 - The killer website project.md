@@ -693,8 +693,65 @@
 
 ## #53
 
+* HTML:
+  1. Use ``<span>`` element to **style** some *text* **different** than the rest.
+     * When used, it is a **child** of the element it *stands within* and **inherits** its *properties*!
+
+    ~~~
+    e.g:
+
+        <div>
+            <h3>Starter</h3>
+            <p class="plan-price">$19 <span>/ meal</span></p>
+            <p class="plan-price-meal">That’s only 13.30$ per meal</p>
+        </div>
+    ~~~
+
 * CSS:
-  1. 
+  1. Use ``box-shadow`` *property* to make a box **stand-out** from the rest of the background.
+     * First value is for X-axis offset.
+     * Second value is for Y-axis offset.
+     * Third value is for the blur (expressed in px generally).
+     * Fourth value is for the color.
+
+    ~~~
+    e.g:
+
+        .plan-box{
+            background-color: #FFF;
+            border-radius: 5px;
+            width: 90%;
+            margin-left: 5%;
+            box-shadow: 0 2px 2px #efefef;
+        }
+    ~~~
+
+# Lectures #54-55 content
+
+1. Design with border radius.
+
+2. How to create box shadows with CSS.
+
+***  
+
+## #54
+
+
+
+
+
+
+
+
+## #55
+
+
+
+
+
+
+
+
 
 
 # Interesting websites
