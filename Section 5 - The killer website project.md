@@ -290,7 +290,7 @@
   3. **Divide** the original font-size by the pixel size we want. The result is the **percentage value** we need to define in ``font-size``.
 
 
-# Lectures #42-44 content
+# Lectures #42-43 content
 
 1. How to put content on a website directly from CSS with the ``:after`` **pseudo-class**.
 
@@ -309,52 +309,52 @@
 
   3. Use ``&mdash;`` HTML entity to define a *larger* dash.
 
-~~~
-e.g:
+    ~~~
+    e.g:
 
-    <section class="section-features">
-            <div class="row">
-                <h2>Get food fast &mdash; not fast food.</h2>
+        <section class="section-features">
+                <div class="row">
+                    <h2>Get food fast &mdash; not fast food.</h2>
 
-                <p class="long-copy">
-                        Hello, we’re Omnifood, your new premium food delivery service.
-                        We know you’re always busy. No time for cooking.
-                        So let us take care of that, we’re really good at it, we promise!
-                </p>
-            </div>
-            
-            <div class="row">
-                <div class="col span-1-of-4">
-                    <i class="icon ion-ios-infinite"></i>
-                    <h3>Up to 365 days/year</h3>
-                    <p>
-                        Never cook again! We really mean that. 
-                        Our subscription plans include up to 365 days/year coverage. 
-                        You can also choose to order more flexibly if that's your style.
+                    <p class="long-copy">
+                            Hello, we’re Omnifood, your new premium food delivery service.
+                            We know you’re always busy. No time for cooking.
+                            So let us take care of that, we’re really good at it, we promise!
                     </p>
                 </div>
-            </div>
-        </section>
-~~~
+                
+                <div class="row">
+                    <div class="col span-1-of-4">
+                        <i class="icon ion-ios-infinite"></i>
+                        <h3>Up to 365 days/year</h3>
+                        <p>
+                            Never cook again! We really mean that. 
+                            Our subscription plans include up to 365 days/year coverage. 
+                            You can also choose to order more flexibly if that's your style.
+                        </p>
+                    </div>
+                </div>
+            </section>
+    ~~~
 
 ## #43
 
 * HTML:
    1. To **extend** a *previously defined* class, **add** a sub-class using a ``" "`` (white space) followed by the sub-class' name.
       * This will allow **extending and redefining** the CSS *decoration*.
-~~~
-e.g: extending "icon ion-ios-infinite" class hierarchy with the "icon-big" sub-class
+    ~~~
+    e.g: extending "icon ion-ios-infinite" class hierarchy with the "icon-big" sub-class
 
-    <div class="col span-1-of-4 box">
-        <i class="icon ion-ios-infinite icon-big"></i>
-        <h3>Up to 365 days/year</h3>
-        <p>
-            Never cook again! We really mean that. 
-            Our subscription plans include up to 365 days/year coverage. 
-            You can also choose to order more flexibly if that's your style.
-        </p>
-    </div>
-~~~
+        <div class="col span-1-of-4 box">
+            <i class="icon ion-ios-infinite icon-big"></i>
+            <h3>Up to 365 days/year</h3>
+            <p>
+                Never cook again! We really mean that. 
+                Our subscription plans include up to 365 days/year coverage. 
+                You can also choose to order more flexibly if that's your style.
+            </p>
+        </div>
+    ~~~
 
 * CSS:
   1. Use ``:after`` *pseudo-class* to **add content** to the website just with CSS.
@@ -386,6 +386,46 @@ e.g: extending "icon ion-ios-infinite" class hierarchy with the "icon-big" sub-c
         }
     ~~~   
    
+# Lectures #44-45 content
+
+1. How to **make a grid** of beautiful images.
+
+2. How to make a nice **zoom-in transition**, only using CSS.
+
+3. A way to make <img> elements **darker**.
+
+***
+
+## #44
+
+* HTML:
+  1. To make a *full-screen-width* grid use **unordered lists**.
+     * Each ``<ul>`` defines a column and each ``<li>`` defines a row.
+     * Use ``<figure>`` to **insert an image** inside each ``<li>``.
+     * Use ``<img>`` to define the image ``src`` and ``alt`` attributes.
+  
+    ~~~
+    e.g:
+
+        <ul class="meals-showcase">
+            <li>
+                <figure class="meal-photo">
+                    <img src="/omnifood/resources/img/1.jpg" alt="Korean bibimbap with egg and vegetables">
+                </figure>
+            </li>
+            <li>
+                <figure class="meal-photo">
+                    <img src="/omnifood/resources/img/2.jpg" alt="Simple italian pizza with cherry tomatoes">
+                </figure>
+            </li>
+        </ul>
+    ~~~
+
+## #45
+
+* CSS:
+  1.   a
+
 # Interesting websites
 
 * Check the "Periodic table of Web Design Process" <a href=https://www.newdesigngroup.ca/website-design/web-design-process-infographic>here</a>.
