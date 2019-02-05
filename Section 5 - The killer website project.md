@@ -534,23 +534,25 @@
 
 # Lectures #48-49 content
 
-1. 
+1. Practice the skillset learnt.
 
-2. 
+2. How to use small icons aligned with some text.
 
-3. .
+3. How to style generic links.
 
 ***
 
 ## #48
 
-
-
-
-
-
+* Nothing new. Only previous content has been used here.
 
 ## #49
+
+* CSS:
+  1. 
+
+
+
 
 # Interesting websites
 
