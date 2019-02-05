@@ -468,14 +468,89 @@
 
 ## #46
 
-* Nothing new. Only previous content has been used here!
+* Nothing new. Only previous content has been used here.
 
 ## #47
 
+* CSS:
+  1. Use CSS **selectors** ``:first-child`` and ``:last-child`` to **extend** a class **behaviour**. They *select* the **first** and **last** *childs* of the class affected.
+
+    ~~~
+    e.g:
+        .steps-box{
+            margin-top: 30px;
+        }
+
+        .steps-box:first-child{
+            text-align: right;
+            padding-right: 3%;
+        }
+
+        .steps-box:last-child{
+            padding-left: 3%;
+            margin-top: 70px;
+        }
+    ~~~
+
+  2. Use CSS **selector** ``:last-of-type`` in the same way of the previous two. It *selects* the the **last sibiling** of the class affected.
+
+    ~~~
+    e.g:
+        .works-step{
+            margin-bottom: 50px;
+        }
+
+        .works-step:last-of-type{
+            margin-bottom: 80px;
+        }
+    ~~~
+  3. The following class ``clear-fix`` is used to remove the ``float`` effects added. It is not necessary to understand it now.
+
+    ~~~
+    e.g:
+
+        .clear-fix{
+            zoom: 1;
+        }
+
+        .clear-fix::after{
+            content: '.';
+            clear: both;
+            display: block;
+            height: 0;
+            visibility: hidden;
+        }
+    ~~~
+
+  4. *Tip*: use a very subtle grey color (``#f4f4f4``) to **divide sections** in an elegant way.
+
+    ~~~
+    e.g:
+
+        .section-steps{
+            background-color: #f4f4f4;
+        }
+    ~~~
+
+# Lectures #48-49 content
+
+1. 
+
+2. 
+
+3. .
+
+***
+
+## #48
 
 
 
 
+
+
+
+## #49
 
 # Interesting websites
 
