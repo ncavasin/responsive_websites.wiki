@@ -728,17 +728,96 @@
 
 # Lectures #54-55 content
 
-1. Design with border radius.
+1. How to use a set of new HTML elements to create forms: ``form``, ``label``, ``input``, ``select``, ``option`` and ``textarea``.
 
-2. How to create box shadows with CSS.
+2. How to style these elements.
 
 ***  
 
 ## #54
 
+* HTML:
+  1. A ``<form>`` is a *group* of **input elements** where all of those elements are grouped.
+     * The ``method`` *attribute* is the **HTTP method** used to *send* the form.
+     * The ``action`` *attribute* is the **script** that *handles* how the form will be *sent*.
 
+  2. Use ``<label>`` element to **represent** a *caption* of the UI.
+     * Use the ``for`` *attribute* to **link the label** with the **input** method's attribute ``name``. It's very handy!
 
+  3. Use ``<input>`` element to insert a **data** type **field** to let the user *edit* it.
+     * Use the ``type`` *attribute* to define the type of input. Normally is set to ``text``. 
+     * Use the ``name`` *attribute* to assign the input field a **name**.
+     * Use the ``id`` *attribute* to assign the input field an **id**.
+     * Use the ``placeholder`` *attribute* as an example of the **expected** input.
+     * Use the ``required`` *keyword* to tell the browser that the field is **obligatory**.
 
+  4. Use the ``<select>`` element to create a **drop-down box**.
+
+  5. Use the ``<option>`` element to define an **option** of the box.
+     * Use the ``value`` *attribute* is used to **search** for the **script** that will **handle** the form once it is *sent*.
+     * Use the ``selected`` **keyword** to make that option the **default** one.
+
+  6. Use the ``<textarea>`` element to define a **multiline** text edit for the user.
+     * Use the ``name`` *attribute* to assign the element field a **name**.
+     * Use the ``placeholder`` *attribute* as an example of the **expected** input.
+
+    ~~~
+    e.g:
+
+        <div class="row">
+            <form method="POST" action="#" class="contact-form">
+                
+                <div class="row">
+                    <div class="col span-1-of-3">
+                        <label for="name">Name</label>
+                    </div>
+                    <div class="col span-2-of-3">
+                        <input type="text" name="name" id="name" placeholder="Your name" required>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col span-1-of-3">
+                        <label for="find-us">How did you find us?</label>    
+                    </div>
+                    <div class="col span-2-of-3">
+                        <select name="find-us" id="find-us">
+                            <option value="friends" selected>Friends</option>
+                            <option value="search">Search engine</option>
+                            <option value="ad">Advertisement</option>
+                            <option value="other">Other</option>
+                        </select>
+                    </div>
+                </div>
+                <div class="row">
+                    <div class="col span-1-of-3">
+                        <label for="news">Newsletter?</label>
+                    </div>
+                    <div class="col span-2-of-3">
+                        <input type="checkbox" name="news" id="news" checked> Yes, please
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col span-1-of-3">
+                        <label>Drop us a line</label>
+                    </div>
+                    <div class="col span-2-of-3">
+                        <textarea name="message" placeholder="Your message "></textarea>
+                    </div>
+                </div>
+
+                <div class="row">
+                    <div class="col span-1-of-3">
+                        <label>&nbsp;</label>
+                    </div>
+                    <div class="col span-2-of-3">
+                        <input type="submit" value="Send it!">
+                    </div>
+                </div>
+            </form>
+        </div>
+    ~~~
 
 
 
