@@ -824,6 +824,35 @@
 
 ## #55
 
+* CSS:
+  1. Use the ``[type]`` *class* **selector** to select **all input** elements of the **defined** type.
+
+    ~~~
+    e.g: selecting all text and email input elements
+
+        input[type=text],
+        input[type=email],
+        select, 
+        textarea{
+            width: 100%;
+            padding: 7px;
+            border-radius: 3px;
+            border: 1px solid #ccc;
+        }
+    ~~~
+
+  2. It **also** works with **pseudo-classes**!
+
+    ~~~
+    e.g: selecting all submit input buttons that are hovered or active
+
+        .btn:hover,
+        .btn:active,
+        input[type=submit]:hover,
+        input[type=submit]:active{
+            background-color: #cf6d17;    
+        }
+    ~~~
 
 
 
