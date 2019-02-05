@@ -549,7 +549,55 @@
 ## #49
 
 * CSS:
-  1. 
+  1. *Tip*: to aling text and icons use **negative** values for ``margin`` *property*.
+    ~~~
+    e.g:
+
+        .icon-small{
+            display: inline-block;
+            width: 30px;
+            text-align: center;
+            color: #e67e22;
+            font-size: 120%;
+            margin-right: 10px;
+
+            /* secret to align text and icons */
+            line-height: 120%;
+            vertical-align: middle;
+            margin-top: -5px;
+        }
+    ~~~
+   
+  2. Use ``border-bottom`` and ``padding-bottom`` *properties* to **style** generic **links** and give them a **custom underlining** instead of the default one.
+    ~~~
+        e.g:
+
+            a:link,
+            a:visited{
+                color: #e67e22;
+                text-decoration: none;
+                padding-bottom: 1px;
+                border-bottom: 1px solid #e67e22;
+                transition: border-bottom 0.2s, color 0.2s;
+            }
+
+            a:hover,
+            a:active{
+                color: #555555;
+                border-bottom: 1px solid transparent;
+            }
+    ~~~
+
+  3. *Tip*: set ``border`` to ``0`` when we **don't** want the the generic-link-styling.
+
+    ~~~
+    e.g:
+        .button-app:link,
+        .button-app:visited{
+            border: 0;
+        }
+    ~~~
+    
 
 
 
