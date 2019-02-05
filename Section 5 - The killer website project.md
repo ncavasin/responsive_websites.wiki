@@ -854,9 +854,21 @@
         }
     ~~~
 
+# Lectures #56-57 content
 
+1. How to build a simple but effective footer.
 
+2. A cool way of using social icons.
 
+***  
+
+## #56
+
+* Nothing new. Only previous content has been used here.
+
+## #57
+
+* 
 
 
 
