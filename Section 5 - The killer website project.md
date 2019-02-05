@@ -597,9 +597,34 @@
             border: 0;
         }
     ~~~
-    
 
+# Lectures #50-51 content
 
+1. How to create a beautiful brackground-image effect.
+
+2. How to effectively communicate what customers have to say.
+
+***  
+
+## #50
+
+* HTML:
+  1. Use ``<blockquote> `` tag to **quote** something from *another* source.
+  2. Use ``<cite>`` tag to represent a **reference** to a creative work.
+
+    ~~~
+    e.g:
+
+        <div class="col span-1-of-3">
+            <blockquote>
+                Omnifood is just awesome! I just launched a startup which leaves me with no time for cooking, so Omnifood is a life-saver. 
+                Now that I got used to it, I couldn't live without my daily meals!
+                <cite><img src="/omnifood/resources/img/customer-1.jpg">Alberto Duncan</cite>                            
+            </blockquote>
+        </div>
+    ~~~
+
+## #51
 
 
 # Interesting websites
