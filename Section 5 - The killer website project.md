@@ -401,7 +401,7 @@
 * HTML:
   1. To make a *full-screen-width* grid use **unordered lists**.
      * Each ``<ul>`` defines a column and each ``<li>`` defines a row.
-     * Use ``<figure>`` to **insert an image** inside each ``<li>``.
+     * Use ``<figure>`` to be able to **insert an image** inside each ``<li>``.
      * Use ``<img>`` to define the image ``src`` and ``alt`` attributes.
   
     ~~~
