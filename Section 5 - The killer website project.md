@@ -405,7 +405,7 @@
      * Use ``<img>`` to define the image ``src`` and ``alt`` attributes.
   
     ~~~
-    e.g:
+    e.g: only showing one column
 
         <ul class="meals-showcase">
             <li>
