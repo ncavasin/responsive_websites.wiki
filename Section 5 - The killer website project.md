@@ -456,6 +456,24 @@
         }
     ~~~
 
+# Lectures #46-47 content
+
+1. How to **draw circles** with CSS.
+
+2. Cool technique to **make separations** between sections.
+
+3. How to incorporate App Store and Play Store buttons.
+
+***
+
+## #46
+
+* Nothing new. Only previous content has been used here!
+
+## #47
+
+
+
 
 
 
