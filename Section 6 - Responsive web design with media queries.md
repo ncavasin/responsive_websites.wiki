@@ -21,17 +21,89 @@
 * HTML:
   1. ``<meta name="viewport" content="width=device-width, initial-scale=1.0">`` **tells** *mobile* devices that they **should not** *zoom out* the page but instead **start** with a **scale of 1**.
 
+    ~~~
+    e.g:
+
+        <head>
+
+            <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+            <link rel="stylesheet" type="text/css" href="vendors/css/normalize.css">
+        
+            <link rel="stylesheet" type="text/css" href="vendors/css/grid.css">
+
+            <link rel="stylesheet" type="text/css" href="resources/css/style.css">
+
+            <link rel="stylesheet" type="text/css" href="resources/css/queries.css"
+
+            <link href="https://fonts.googleapis.com/css?family=Lato:100,300,300i,400" rel="stylesheet">
+
+            <link rel="stylesheet" type="text/css" href="vendors/css/ionicons.min.css">
+            <title>Omnifood</title>
+
+        </head>
+    ~~~
+
 * CSS:
   1.  Use the ``@media`` queries to modify **all** necesary styling in order to make the website **responsive**.
   
   2. Queries syntax is ``@media only screen and (max-width: `` **width_in_pixels**``)``
      * **width_in_pixels** is equivalent to the different breakpoint values. 
+     * Inside of each query **redefine** older **rules** with *new* properties/values in order to **adapt** the **styling** to the different *breakpoints*.
+
+    ~~~
+    e.g:
+
+        /* Small tablet to big tablet: from 768px to 1023px */
+        @media only screen and (max-width: 1023px){
+                
+            body{ font-size: 18px;}
+            
+            section{ padding: 60px 0;}
+
+            .long-copy{
+                width: 80%;
+                margin-left: 10%;
+            }
+
+            .steps-box{ margin-top: 10px; }
+
+            .steps-box:last-child{ margin-top: 10px;}
+
+            .works-step{ margin-bottom: 40px; }
+
+            .works-step p{ margin-right: -4px;}
+
+            .works-step:last-of-type{ 
+                margin-top: 20px;
+                margin-bottom: 60px; 
+            }
+
+            .app-screen{ width: 60%; }
+
+            .button-app img{ margin-right: 0;}
+            
+            .icon-small{
+                width: 17px;
+                margin-right: 5px;
+                padding-top: 5px;
+            }
+
+            .city-feature{ font-size: 85%; }
+
+            .plan-box div{ font-size: 90%; }
+
+            .plan-box ul li{ font-size: 80%; }
+
+            .contact-form{ width: 85%; }  
+        }
+    ~~~
 
 ## #59
 
 * Nothing new. Only previous content has been used here.
 
-## 60
+## #60
 
 * CSS:
   1. 
