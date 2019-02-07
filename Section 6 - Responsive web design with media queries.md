@@ -105,5 +105,25 @@
 
 ## #60
 
+* HTML:
+  1. Use ``<script>`` element to **embed** JS **scripts**.
+     * Use ``src`` *attribute* to specify where the **script** is **located**.
+
 * CSS:
-  1. 
+  1. In an **ideal** world all the website should **display** the **same** in **every** broswer. However, that **isn't** what really happens.
+
+  2. Each browser has its own **CSS prefixes** which only apply to them specifically:
+   
+        ![CSS vendor specific](https://www.browserwork.com/slides/images/vendor_specific_prefix.png)
+
+  3. Consider installing an **extension** that **autoformats** the needed CSS properties **automagically** to avoid doing it manually.
+
+# Interesting websites
+
+* JavaScript script for making old browsers correctly interpret media queries <a href="https://www.jsdelivr.com/package/npm/respond.js">here</a>.
+
+*  Another JS script for making old browsers correctly interpret HTML5 elements <a href="https://www.jsdelivr.com/package/npm/html5shiv">here</a>.
+
+* JS script that allows using CSS3 pseudo-classes in IE 6-7-8 <a href="https://www.jsdelivr.com/package/npm/selectivizr">here</a>.
+
+* **Remember** to visit <a href="http://caniuse.com">can i use</a> website to check **in which browser** CSS3 properties are **supported**.
