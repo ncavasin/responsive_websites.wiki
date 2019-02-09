@@ -6,17 +6,16 @@
    * Select and manipulate HTML elements.
    * Create animations.
    * Develop AJAX apps.
-3.   
 
 # Lectures #61-67 content
-
-***
 
 ## #61
 
 * Code download.
 
 ## #62
+
+* CSS not used.
 
 * jQuery:
    1. To **select*** an HTML element use ``$`` followed by the *element's* **name** between *brackets*.
@@ -53,8 +52,41 @@
 
 ## #64
 
+* CSS:
+  1. Use ``z-index`` *property* to define the **vertical stacking** of HTML elements. The **greatest** the value, the **more on top** it will be *respectively* to *anothers*.
+
+    ~~~
+    e.g:
+        .sticky{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.98);
+            box-shadow: 0 2px 2px #efefef;
+            z-index: 9999;
+        }
+    ~~~
+
 * jQuery:
-  1.  
+  1.  Used ``waypoint`` function to complete the *sticky* navigation bar based on the **scrolling direction**.
+
+    ~~~
+    e.g:
+        $(document).ready(function(){
+
+            $('.js--section-features').waypoint(function(direction){
+                if(direction == "down"){
+                    $('nav').addClass('sticky');
+                }else{
+                    $('nav').removeClass('sticky');
+                }
+                
+            }, {
+                offset: '60px'
+            });   
+        });
+    ~~~
 
 # Interesting jQuery plug-in websites
 
