@@ -10,9 +10,17 @@
 
 # Lectures #61-67 content
 
-1. jQuery:
-   * To **select*** an HTML element use ``$`` followed by the *element's* **name** between *brackets*.
-   * To **define** a **function** associated to a selected element, use ``.`` (dot) followed by the *function's* **name**.
+***
+
+## #61
+
+* Code download.
+
+## #62
+
+* jQuery:
+   1. To **select*** an HTML element use ``$`` followed by the *element's* **name** between *brackets*.
+   2. To **define** a **function** associated to a selected element, use ``.`` (dot) followed by the *function's* **name**.
 
     ~~~
     e.g:
@@ -26,11 +34,27 @@
     });
     ~~~
 
-***
+## #63
 
-## #61
+* CSS:
+  1. Use ``position`` *property* combined with the ``fixed`` value to make an HTML **element** **stay** in the **same point** respective to when **scrolling**.
 
+    ~~~
+    e.g:
 
+        .sticky{
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background-color: rgba(255, 255, 255, 0.98);
+        }
+    ~~~
+
+## #64
+
+* jQuery:
+  1.  
 
 # Interesting jQuery plug-in websites
 
