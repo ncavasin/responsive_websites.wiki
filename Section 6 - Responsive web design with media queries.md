@@ -120,6 +120,8 @@
 
 # Interesting websites
 
+* Preview your website on multiple mobile devices at once <a href="https://www.responsinator.com/">here</a>.
+
 * JavaScript script for making old browsers correctly interpret media queries <a href="https://www.jsdelivr.com/package/npm/respond.js">here</a>.
 
 *  Another JS script for making old browsers correctly interpret HTML5 elements <a href="https://www.jsdelivr.com/package/npm/html5shiv">here</a>.
