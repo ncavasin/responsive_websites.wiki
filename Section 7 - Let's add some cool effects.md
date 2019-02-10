@@ -197,12 +197,47 @@
         </section>
     ~~~
 
+## #66
+
+* HTML:
+  1. Modified HTML again to use the ``waypoint`` jQuery plug-in and some **animations** in CSS. Check the whole ``index.html`` file to view them.
+
+* CSS:
+  1. Added a vendor ``animated.css`` file that has all the animations used by the jQuery script. **Check** them **<a href="https://daneden.github.io/animate.css/">here</a>.**
+
+* jQuery:
+  1. Modified the ``script.js`` file to add some **animations** on-scroll *combining* ``waypoint`` plug-in with the ``animated.css`` file.
+
+    ~~~
+    e.g:
+
+        /* CSS animations on scroll */
+        $('.js--wp-1').waypoint(function(direction){
+            $('.js--wp-1').addClass('animated fadeIn');
+        }, {
+            offset: '50%'
+        });  
+
+        $('.js--wp-2').waypoint(function(direction){
+            $('.js--wp-2').addClass('animated fadeInUp');
+        }, {
+            offset: '50%'
+        });  
+
+        $('.js--wp-3').waypoint(function(direction){
+            $('.js--wp-3').addClass('animated pulse');
+        }, {
+            offset: '50%'
+        });  
+    ~~~
+
+## #67
 
 
 # Interesting jQuery plug-in websites
 
+* CSS animations <a href="https://daneden.github.io/animate.css/">here</a>.
 * Webappers <a href="http://www.webappers.com/category/components/tooltips/">here</a>.
-* <a href="">here</a>.
 * jQuery rain <a href="http://www.jqueryrain.com/">here</a>.
 * Magnific popup <a href="https://dimsemenov.com/plugins/magnific-popup/">here</a>.
 * Tooltipster <a href="https://dimsemenov.com/plugins/magnific-popup/">here</a>.
