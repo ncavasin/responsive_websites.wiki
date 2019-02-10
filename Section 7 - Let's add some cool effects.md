@@ -1,6 +1,4 @@
 # Content
-
-## Let's add some cool effects with jQuery
 1. jQuery is the most popular JS framework.
 2. jQuery makes very easy to:
    * Select and manipulate HTML elements.
@@ -14,6 +12,8 @@
 * Code download.
 
 ## #62
+
+* HTML not used.
 
 * CSS not used.
 
@@ -35,6 +35,8 @@
 
 ## #63
 
+* HTML not used.
+
 * CSS:
   1. Use ``position`` *property* combined with the ``fixed`` value to make an HTML **element** **stay** in the **same point** respective to when **scrolling**.
 
@@ -51,6 +53,8 @@
     ~~~
 
 ## #64
+
+* HTML not used.
 
 * CSS:
   1. Use ``z-index`` *property* to define the **vertical stacking** of HTML elements. The **greatest** the value, the **more on top** it will be *respectively* to *anothers*.
@@ -89,6 +93,55 @@
     ~~~
 
 ## #65
+
+* HTML: 
+  1. Modifications made to use our jQuery script.
+
+    ~~~
+    e.g:
+        <div class="hero-text-box">
+            <h1>Goodbye junk food.<br>Hello super healthy meals.</h1>
+            <a class="btn btn-full js--scroll-to-plans" href="#">I’m hungry</a>
+            <a class="btn btn-ghost js--scroll-to-start" href="#">Show me more</a>
+        </div>
+
+        <section class="section-plans js--section-plans">
+            section_content_here
+        </section>
+
+        <section class="section-features js--section-start">
+            section_content_here
+        </section>
+    ~~~
+
+  2. Modifications made to use the vendor jQuery plug-in.
+
+    ~~~
+    e.g:
+
+        <ul class="main-nav">
+            <li><a href="#features">Food delivery</a></li>
+            <li><a href="#meals">How it works</a></li>
+            <li><a href="#cities">Our cities</a></li>
+            <li><a href="#plans">Sign up</a></li>
+        </ul>
+
+        <section class="section-features js--section-features" id="features">
+            section_content_here
+        </section>
+
+        <section class="section-meals" id="meals">
+            section_content_here
+        </section>
+
+        <section class="section-cities" id="cities">
+            section_content_here
+        </section>
+        
+        <section class="section-plans id="plans">
+            section_content_here
+        </section>
+    ~~~
 
 * jQuery:
   1. Used jQuery to create a smooth **scrolling effect**. Its main *disadvantage* is that it **isn't generic**.
@@ -145,56 +198,6 @@
         }
     }
     });
-    ~~~
-
-
-* HTML: 
-  1. Modifications made to use our jQuery script.
-
-    ~~~
-    e.g:
-        <div class="hero-text-box">
-            <h1>Goodbye junk food.<br>Hello super healthy meals.</h1>
-            <a class="btn btn-full js--scroll-to-plans" href="#">I’m hungry</a>
-            <a class="btn btn-ghost js--scroll-to-start" href="#">Show me more</a>
-        </div>
-
-        <section class="section-plans js--section-plans">
-            section_content_here
-        </section>
-
-        <section class="section-features js--section-start">
-            section_content_here
-        </section>
-    ~~~
-
-  2. Modifications made to use the vendor jQuery plug-in.
-
-    ~~~
-    e.g:
-
-        <ul class="main-nav">
-            <li><a href="#features">Food delivery</a></li>
-            <li><a href="#meals">How it works</a></li>
-            <li><a href="#cities">Our cities</a></li>
-            <li><a href="#plans">Sign up</a></li>
-        </ul>
-
-        <section class="section-features js--section-features" id="features">
-            section_content_here
-        </section>
-
-        <section class="section-meals" id="meals">
-            section_content_here
-        </section>
-
-        <section class="section-cities" id="cities">
-            section_content_here
-        </section>
-        
-        <section class="section-plans id="plans">
-            section_content_here
-        </section>
     ~~~
 
 ## #66
