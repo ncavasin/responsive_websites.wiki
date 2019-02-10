@@ -70,7 +70,7 @@
 
 * jQuery:
   1.  Used ``waypoint`` function to complete the *sticky* navigation bar based on the **scrolling direction**.
-
+      
     ~~~
     e.g:
         $(document).ready(function(){
@@ -87,6 +87,117 @@
             });   
         });
     ~~~
+
+## #65
+
+* jQuery:
+  1. Used jQuery to create a smooth **scrolling effect**. Its main *disadvantage* is that it **isn't generic**.
+     * Had to **modify** the HTML *adding* a new JS-exclusive-use **class** to the *button* element.
+     * Then **added** another new JS-exclusive-use class to the *section* element that the button *points to*.
+     * Used the jQuery script to **link** them and create the smooth scrolling effect.
+
+    ~~~
+    e.g:
+
+        $('.js--scroll-to-plans').click(function(){
+            $('html, body').animate({scrollTop: $('.js--section-plans').offset().top}, 1000);
+        });
+    ~~~
+
+  2. Used a **generic** plug-in to **replace** that smooth scrolling effect. 
+     * Had to **modify** the **HTML anchors** *adding* a unique **prefix**.
+     * Then **added** an ``id`` *attribute* that **matches** that **anchors prefix**.
+     * Snippet:
+    ~~~
+    // Select all links with hashes
+    $('a[href*="#"]')
+    // Remove links that don't actually link to anything
+    .not('[href="#"]')
+    .not('[href="#0"]')
+    .click(function(event) {
+    // On-page links
+    if (
+        location.pathname.replace(/^\//, '') == this.pathname.replace(/^\//, '') 
+        && 
+        location.hostname == this.hostname
+    ) {
+        // Figure out element to scroll to
+        var target = $(this.hash);
+        target = target.length ? target : $('[name=' + this.hash.slice(1) + ']');
+        // Does a scroll target exist?
+        if (target.length) {
+        // Only prevent default if animation is actually gonna happen
+        event.preventDefault();
+        $('html, body').animate({
+            scrollTop: target.offset().top
+        }, 1000, function() {
+            // Callback after animation
+            // Must change focus!
+            var $target = $(target);
+            $target.focus();
+            if ($target.is(":focus")) { // Checking if the target was focused
+            return false;
+            } else {
+            $target.attr('tabindex','-1'); // Adding tabindex for elements not focusable
+            $target.focus(); // Set focus again
+            };
+        });
+        }
+    }
+    });
+    ~~~
+
+
+* HTML: 
+  1. Modifications made to use our jQuery script.
+
+    ~~~
+    e.g:
+        <div class="hero-text-box">
+            <h1>Goodbye junk food.<br>Hello super healthy meals.</h1>
+            <a class="btn btn-full js--scroll-to-plans" href="#">I’m hungry</a>
+            <a class="btn btn-ghost js--scroll-to-start" href="#">Show me more</a>
+        </div>
+
+        <section class="section-plans js--section-plans">
+            section_content_here
+        </section>
+
+        <section class="section-features js--section-start">
+            section_content_here
+        </section>
+    ~~~
+
+  2. Modifications made to use the vendor jQuery plug-in.
+
+    ~~~
+    e.g:
+
+        <ul class="main-nav">
+            <li><a href="#features">Food delivery</a></li>
+            <li><a href="#meals">How it works</a></li>
+            <li><a href="#cities">Our cities</a></li>
+            <li><a href="#plans">Sign up</a></li>
+        </ul>
+
+        <section class="section-features js--section-features" id="features">
+            section_content_here
+        </section>
+
+        <section class="section-meals" id="meals">
+            section_content_here
+        </section>
+
+        <section class="section-cities" id="cities">
+            section_content_here
+        </section>
+        
+        <section class="section-plans id="plans">
+            section_content_here
+        </section>
+    ~~~
+
+
 
 # Interesting jQuery plug-in websites
 
