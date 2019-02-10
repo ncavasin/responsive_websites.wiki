@@ -276,7 +276,7 @@
         });
     ~~~
 
-# Interesting jQuery plug-in and CSS animations websites
+# Interesting websites
 
 * CSS animations <a href="https://daneden.github.io/animate.css/">here</a>.
 * Webappers <a href="http://www.webappers.com/category/components/tooltips/">here</a>.
@@ -286,4 +286,3 @@
 * Google Maps plugin <a href="https://www.npmjs.com/package/maplace-js">here</a>.
 * Typing effect plugin <a href="https://steven.codes/typerjs/">here</a>.
 * One page scroll <a href="http://www.thepetedesign.com/demos/onepage_scroll_demo.html">here</a>.
-* <a href="">here</a>.
