@@ -233,6 +233,48 @@
 
 ## #67
 
+* HTML:
+  1. Added a new button and image
+
+* CSS:
+  1. Use ``cursor`` *property* to define the **image** of the **cursor** and set it to ``pointer`` to change it when the mouse is **positioned** over a **link**.
+
+    ~~~
+    e.g:
+
+        .mobile-nav-icon{
+            float: right;
+            margin-top: 30px;
+            cursor: pointer;
+            display: none;
+        }
+    ~~~
+
+  2. **Modified** ``queries.css`` to make the navigation bar **responsive**.
+     
+
+* jQuery:
+  1. Added a **deployable** navigation **menu** with the following code.
+
+    ~~~
+    e.g:
+        /* Mobile navigation */
+        $('.js--nav-icon').click(function(){
+            var nav = $('.js--main-nav');
+
+            nav.slideToggle(200);
+
+            var icon = $('.js--nav-icon i');
+
+            if(icon.hasClass('icon ion-md-menu')){
+                icon.addClass('icon ion-md-close');
+                icon.removeClass('icon ion-md-menu');
+            }else{
+                icon.removeClass('icon ion-md-close');
+                icon.addClass('icon ion-md-menu');
+            }
+        });
+    ~~~
 
 # Interesting jQuery plug-in websites
 
