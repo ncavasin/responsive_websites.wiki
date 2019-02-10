@@ -276,7 +276,7 @@
         });
     ~~~
 
-# Interesting jQuery plug-in websites
+# Interesting jQuery plug-in and CSS animations websites
 
 * CSS animations <a href="https://daneden.github.io/animate.css/">here</a>.
 * Webappers <a href="http://www.webappers.com/category/components/tooltips/">here</a>.
