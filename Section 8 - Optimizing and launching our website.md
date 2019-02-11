@@ -64,9 +64,9 @@
 * Favicon generator <a href="https://realfavicongenerator.net/">here</a>.
 * Online image compressor for big images <a href="https://imagecompressor.com/">here</a>.
 * CSS minifier <a href="http://www.minifycss.com/css-compressor/">here</a>.
-* <a href="">here</a>.
-* <a href="">here</a>.
-* <a href="">here</a>.
+* JS minifier <a href="http://www.minifyjavascript.com/">here</a>.
+* Validate HTML elements <a href="http://validator.w3.org/">here</a>.
+* Preview the website on multiple mobile devices at once <a href="http://www.responsinator.com/">here</a>.
 * <a href="">here</a>.
 * <a href="">here</a>.
 * <a href="">here</a>.
