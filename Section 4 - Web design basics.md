@@ -100,10 +100,15 @@
 
 * Check beautiful these beautiful websites:
     * <a href=https://www.siteinspire.com/>Site inspire</a>.
+
     * <a href=https://dribbble.com/>Dribble</a>.
+
     * <a href=https://www.behance.net/>Behance</a>.
+
     * <a href=https://onepagelove.com/>One page one love</a>.
+
     * <a href=https://www.admiretheweb.com/>Admire the web</a>.
+    
     * Dribble designers:
       * <a href=https://dribbble.com/victorerixon>Victor Erixon</a>.
       * <a href=https://dribbble.com/benske>Benoit Boucart</a>.
@@ -112,8 +117,11 @@
 
 # Interesting resources:
   * <a href=https://calltoidea.com/>Design elements</a>.
+
   * <a href=http://femmebot.github.io/google-type/>Google fonts inspiration</a>.
+
   * <a href=https://github.com/dypsilon/frontend-dev-bookmarks>Fron-end developer resources</a>.
+
   * <a href=https://www.designroundup.xyz/oozled>Curated resources for everything creative</a>.
   
   
