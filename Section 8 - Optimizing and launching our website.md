@@ -78,10 +78,15 @@
 
 ## #71
 
-
-
+* Launching the website:
+  1. Choose and buy a domain name (i.e www.omnifood.com)
+  2. Buy web hosting => "a folder in the internet where we put all our files".
+  3. Upload our website to the world!
 
 ## #72
+
+* Google analytics:
+* 
 
 # Interesting websites
 
@@ -91,7 +96,7 @@
 * JS minifier <a href="http://www.minifyjavascript.com/">here</a>.
 * Validate HTML elements <a href="http://validator.w3.org/">here</a>.
 * Preview the website on multiple mobile devices at once <a href="http://www.responsinator.com/">here</a>.
-* <a href="">here</a>.
+* Check Go-Daddy <a href="https://www.godaddy.com/es/">here</a>.
 * <a href="">here</a>.
 * <a href="">here</a>.
 * <a href="">here</a>.
