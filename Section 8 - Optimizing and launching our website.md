@@ -8,6 +8,8 @@
 2. Enhancing website speed:
    * **Optimizing** heavy images.
    * **Minifying** CSS and jQuery code.
+3. Search engine optimization (**SEO**).
+   * **Techniques** that **improve** and **promote** a website to increase the number of **visitors** the site receives from search engines.   
 
 ***
 
@@ -48,9 +50,31 @@
 
 ## #70
 
+* Basic SEO:
+  1. Use ``<meta>`` *tag* combined with the ``name`` *attribute* set to ``"description"`` to **briefly** describe the website on the **search result page**.
 
+  2. Use the <a href="http://validator.w3.org/"> W3 official HTML validator</a> to verify the HTML.
 
+  3. **Content** is **king**, always!
 
+  4. Place **keywords** *stategically* in the HTML document to **perform** well in search **rankings**. Keywords are what **users** use to **find** the **website**.
+
+     * Avoid keywords spamming.
+     * Use them **only** in:
+       1. Title.
+       2. Meta description tag.
+       3. Headings.
+       4. Links. 
+
+  5. Use **backlinks**.  
+     * Search engines **rank** websites *partially* **based** on the **number** and **quality** of **links** that **point** to the each **site**. 
+     * It happens when users use *other websites* to *get to us*.
+     * It's like **recommendation** letters from **another websites**.
+
+* HTML:
+  1. Use ``<meta>`` *tag* combined with the ``charset`` *attribute* set to ``"utf-8"` to **indicate** the character **encoding** of the website.
+
+* CSS not used.
 
 ## #71
 
