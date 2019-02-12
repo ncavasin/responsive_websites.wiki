@@ -85,8 +85,15 @@
 
 ## #72
 
-* Google analytics:
-* 
+* Site maintenance:
+  1. **Keep track** of the website's **success**.
+  2. **Monitor* the user's **behaviour**.
+  3. **Adjust** the website **according** to the **results**!
+  4. <a href="https://analytics.google.com">Google Analytics</a> is the solution to go!
+     * Once you register, you get a **Tracking Id** and a **JS script**.
+     * Paste the script to the HTML code.
+       * If the website has **multiple pages**, **paste** it to **each page**.
+     * Enjoy! 
 
 # Interesting websites
 
@@ -97,6 +104,6 @@
 * Validate HTML elements <a href="http://validator.w3.org/">here</a>.
 * Preview the website on multiple mobile devices at once <a href="http://www.responsinator.com/">here</a>.
 * Check Go-Daddy <a href="https://www.godaddy.com/es/">here</a>.
-* <a href="">here</a>.
+* Check Google Analytics <a href="https://analytics.google.com">here</a>.
 * <a href="">here</a>.
 * <a href="">here</a>.
