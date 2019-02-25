@@ -185,7 +185,5 @@
 
 # Interesting websites
 
-* <a href="">here</a>.
-* <a href="">here</a>.
-* <a href="">here</a>.
-* <a href="">here</a>.
+* W3 flexbox article <a href="https://www.w3schools.com/css/css3_flexbox.asp">here</a>.
+* A complete guide to Flexbox <a href="https://css-tricks.com/snippets/css/a-guide-to-flexbox/">here</a>.
